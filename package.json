@@ -1,0 +1,28 @@
+{
+  "name": "ink-scraper-fns",
+  "version": "1.0.0",
+  "description": "Proprietary fns for ink-scraper",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup-credentials": "node setup-credentials.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarathantony/ink-scraper-fns.git"
+  },
+  "keywords": [
+    "proprietary"
+  ],
+  "author": "sarathantony@yahoo.co.in",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sarathantony/ink-scraper-fns/issues"
+  },
+  "homepage": "https://github.com/sarathantony/ink-scraper-fns#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.9",
+    "pdf-parse": "^2.4.5"
+  }
+}
